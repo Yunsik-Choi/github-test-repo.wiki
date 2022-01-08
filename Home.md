@@ -1,5 +1,8 @@
 # Welcome to the github-test-repo wiki!
 
+### Projects Kanban Board 사용법
+[https://github.com/Yunsik-Choi/github-test-repo/wiki/Projects-Kanban-Board-%EC%82%AC%EC%9A%A9%EB%B2%95](https://github.com/Yunsik-Choi/github-test-repo/wiki/Projects-Kanban-Board-%EC%82%AC%EC%9A%A9%EB%B2%95)
+
 ### Labels 명세서
 [https://github.com/Yunsik-Choi/github-test-repo/wiki/Labels-%EB%AA%85%EC%84%B8%EC%84%9C](https://github.com/Yunsik-Choi/github-test-repo/wiki/Labels-%EB%AA%85%EC%84%B8%EC%84%9C)
 
